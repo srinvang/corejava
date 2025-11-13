@@ -1,0 +1,41 @@
+# === Java ===
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.iml
+
+# === IntelliJ IDEA ===
+.idea/
+*.iws
+*.ipr
+out/
+gen/
+
+# === Eclipse (optional if using Eclipse) ===
+.project
+.classpath
+.settings/
+
+# === Maven / Gradle ===
+target/
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+
+# === Logs ===
+logs/
+*.log
+
+# === Temporary files ===
+*.tmp
+*.bak
+*.swp
+
+# === VS Code (if you use it) ===
+.vscode/
